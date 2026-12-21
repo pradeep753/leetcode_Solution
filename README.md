@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/pradeep753/leetcode_Solution/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/pradeep753/leetcode_Solution/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0059-spiral-matrix-ii) |
+| [0078-subsets](https://github.com/pradeep753/leetcode_Solution/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/pradeep753/leetcode_Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/pradeep753/leetcode_Solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/pradeep753/leetcode_Solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/pradeep753/leetcode_Solution/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/pradeep753/leetcode_Solution/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/pradeep753/leetcode_Solution/tree/master/0078-subsets) |
 | [0095-unique-binary-search-trees-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/pradeep753/leetcode_Solution/tree/master/0131-palindrome-partitioning) |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/pradeep753/leetcode_Solution/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/pradeep753/leetcode_Solution/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/pradeep753/leetcode_Solution/tree/master/0191-number-of-1-bits) |
