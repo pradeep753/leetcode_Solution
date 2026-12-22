@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0696-count-binary-substrings](https://github.com/pradeep753/leetcode_Solution/tree/master/0696-count-binary-substrings) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/pradeep753/leetcode_Solution/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2409-count-days-spent-together](https://github.com/pradeep753/leetcode_Solution/tree/master/2409-count-days-spent-together) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pradeep753/leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/pradeep753/leetcode_Solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/pradeep753/leetcode_Solution/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Backtracking
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1935-maximum-number-of-words-you-can-type](https://github.com/pradeep753/leetcode_Solution/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2747-count-zero-request-servers](https://github.com/pradeep753/leetcode_Solution/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/pradeep753/leetcode_Solution/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pradeep753/leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -313,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/pradeep753/leetcode_Solution/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pradeep753/leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/pradeep753/leetcode_Solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Trie
 |  |
@@ -375,11 +378,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pradeep753/leetcode_Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2747-count-zero-request-servers](https://github.com/pradeep753/leetcode_Solution/tree/master/2747-count-zero-request-servers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pradeep753/leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/pradeep753/leetcode_Solution/tree/master/0169-majority-element) |
 | [1267-count-servers-that-communicate](https://github.com/pradeep753/leetcode_Solution/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pradeep753/leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
