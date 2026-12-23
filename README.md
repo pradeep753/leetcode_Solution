@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/pradeep753/leetcode_Solution/tree/master/0131-palindrome-partitioning) |
 | [0968-binary-tree-cameras](https://github.com/pradeep753/leetcode_Solution/tree/master/0968-binary-tree-cameras) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pradeep753/leetcode_Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/pradeep753/leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/pradeep753/leetcode_Solution/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/pradeep753/leetcode_Solution/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/3693-climbing-stairs-ii) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/pradeep753/leetcode_Solution/tree/master/0344-reverse-string) |
 | [0696-count-binary-substrings](https://github.com/pradeep753/leetcode_Solution/tree/master/0696-count-binary-substrings) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/pradeep753/leetcode_Solution/tree/master/1935-maximum-number-of-words-you-can-type) |
+| [2262-total-appeal-of-a-string](https://github.com/pradeep753/leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/pradeep753/leetcode_Solution/tree/master/2409-count-days-spent-together) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pradeep753/leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/pradeep753/leetcode_Solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/pradeep753/leetcode_Solution/tree/master/0169-majority-element) |
 | [0706-design-hashmap](https://github.com/pradeep753/leetcode_Solution/tree/master/0706-design-hashmap) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/pradeep753/leetcode_Solution/tree/master/1935-maximum-number-of-words-you-can-type) |
+| [2262-total-appeal-of-a-string](https://github.com/pradeep753/leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [2747-count-zero-request-servers](https://github.com/pradeep753/leetcode_Solution/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/pradeep753/leetcode_Solution/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pradeep753/leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
