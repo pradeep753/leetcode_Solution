@@ -307,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/pradeep753/leetcode_Solution/tree/master/0062-unique-paths) |
 | [0096-unique-binary-search-trees](https://github.com/pradeep753/leetcode_Solution/tree/master/0096-unique-binary-search-trees) |
 | [0166-fraction-to-recurring-decimal](https://github.com/pradeep753/leetcode_Solution/tree/master/0166-fraction-to-recurring-decimal) |
+| [0319-bulb-switcher](https://github.com/pradeep753/leetcode_Solution/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pradeep753/leetcode_Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pradeep753/leetcode_Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -465,4 +466,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pradeep753/leetcode_Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/pradeep753/leetcode_Solution/tree/master/3364-minimum-positive-sum-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/pradeep753/leetcode_Solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
