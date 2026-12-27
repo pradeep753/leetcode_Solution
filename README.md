@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/pradeep753/leetcode_Solution/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/pradeep753/leetcode_Solution/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/pradeep753/leetcode_Solution/tree/master/0070-climbing-stairs) |
 | [0095-unique-binary-search-trees-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/pradeep753/leetcode_Solution/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/pradeep753/leetcode_Solution/tree/master/0097-interleaving-string) |
@@ -316,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/pradeep753/leetcode_Solution/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/pradeep753/leetcode_Solution/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/pradeep753/leetcode_Solution/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/pradeep753/leetcode_Solution/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/pradeep753/leetcode_Solution/tree/master/0096-unique-binary-search-trees) |
 | [0166-fraction-to-recurring-decimal](https://github.com/pradeep753/leetcode_Solution/tree/master/0166-fraction-to-recurring-decimal) |
 | [0319-bulb-switcher](https://github.com/pradeep753/leetcode_Solution/tree/master/0319-bulb-switcher) |
@@ -487,4 +489,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/pradeep753/leetcode_Solution/tree/master/0319-bulb-switcher) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/pradeep753/leetcode_Solution/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
