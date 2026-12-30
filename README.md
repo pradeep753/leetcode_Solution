@@ -331,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/pradeep753/leetcode_Solution/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/pradeep753/leetcode_Solution/tree/master/0096-unique-binary-search-trees) |
 | [0166-fraction-to-recurring-decimal](https://github.com/pradeep753/leetcode_Solution/tree/master/0166-fraction-to-recurring-decimal) |
+| [0223-rectangle-area](https://github.com/pradeep753/leetcode_Solution/tree/master/0223-rectangle-area) |
 | [0319-bulb-switcher](https://github.com/pradeep753/leetcode_Solution/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pradeep753/leetcode_Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -515,4 +516,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/pradeep753/leetcode_Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/pradeep753/leetcode_Solution/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
