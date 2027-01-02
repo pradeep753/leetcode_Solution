@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/pradeep753/leetcode_Solution/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/pradeep753/leetcode_Solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/pradeep753/leetcode_Solution/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/pradeep753/leetcode_Solution/tree/master/0139-word-break) |
 | [0968-binary-tree-cameras](https://github.com/pradeep753/leetcode_Solution/tree/master/0968-binary-tree-cameras) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pradeep753/leetcode_Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/pradeep753/leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/pradeep753/leetcode_Solution/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0136-single-number](https://github.com/pradeep753/leetcode_Solution/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/pradeep753/leetcode_Solution/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/pradeep753/leetcode_Solution/tree/master/0139-word-break) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pradeep753/leetcode_Solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/pradeep753/leetcode_Solution/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/pradeep753/leetcode_Solution/tree/master/0200-number-of-islands) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/pradeep753/leetcode_Solution/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/pradeep753/leetcode_Solution/tree/master/0115-distinct-subsequences) |
 | [0131-palindrome-partitioning](https://github.com/pradeep753/leetcode_Solution/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/pradeep753/leetcode_Solution/tree/master/0139-word-break) |
 | [0166-fraction-to-recurring-decimal](https://github.com/pradeep753/leetcode_Solution/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/pradeep753/leetcode_Solution/tree/master/0168-excel-sheet-column-title) |
 | [0257-binary-tree-paths](https://github.com/pradeep753/leetcode_Solution/tree/master/0257-binary-tree-paths) |
@@ -304,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/pradeep753/leetcode_Solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/pradeep753/leetcode_Solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0133-clone-graph](https://github.com/pradeep753/leetcode_Solution/tree/master/0133-clone-graph) |
+| [0139-word-break](https://github.com/pradeep753/leetcode_Solution/tree/master/0139-word-break) |
 | [0160-intersection-of-two-linked-lists](https://github.com/pradeep753/leetcode_Solution/tree/master/0160-intersection-of-two-linked-lists) |
 | [0166-fraction-to-recurring-decimal](https://github.com/pradeep753/leetcode_Solution/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/pradeep753/leetcode_Solution/tree/master/0169-majority-element) |
@@ -369,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/pradeep753/leetcode_Solution/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/pradeep753/leetcode_Solution/tree/master/0139-word-break) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -518,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/pradeep753/leetcode_Solution/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/pradeep753/leetcode_Solution/tree/master/0139-word-break) |
 ## Topological Sort
 |  |
 | ------- |
@@ -534,4 +540,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/pradeep753/leetcode_Solution/tree/master/0278-first-bad-version) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/pradeep753/leetcode_Solution/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
